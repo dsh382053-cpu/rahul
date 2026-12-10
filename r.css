@@ -1,0 +1,38 @@
+body {
+    margin: 0;
+    background: #222;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.game-box {
+    margin: 30px auto;
+    width: 450px;
+    max-width: 90%;
+}
+
+h1 {
+    color: #00ff88;
+}
+
+canvas {
+    background: #111;
+    border: 3px solid #00ff88;
+    display: block;
+    margin: 15px auto;
+    max-width: 100%;
+}
+
+button {
+    background: #00ff88;
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #00cc66;
+}
